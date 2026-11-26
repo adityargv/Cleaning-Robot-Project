@@ -1,3 +1,4 @@
+
 📌 Project Overview
 
 The Smart Cleaning Robot is an ESP32-based robotic system programmed in C++ using the Arduino framework. It is designed to perform both dry and wet floor cleaning using a brush mechanism and a water pump.
@@ -109,3 +110,4 @@ Automatic water flow control.
 Mobile application control using Wi-Fi.
 
 Improved battery management and cleaning efficiency.
+
